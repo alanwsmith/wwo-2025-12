@@ -1,1 +1,8 @@
-/* no extra styles for this site */
+bitty-1-3 {
+  display: flex;
+  justify-content: center;
+}
+
+.bat {
+  height: 80vh;
+}

@@ -1189,7 +1189,6 @@ iframe {
 }
 img {
   max-width: 100%;
-  border: var(--accent-border);
 }
 input {
   margin: var(--xxxsmall-margin);
